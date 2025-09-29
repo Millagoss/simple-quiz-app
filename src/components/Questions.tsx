@@ -57,7 +57,7 @@ export const Questions = ({ questions }: { questions: Question[] }) => {
       />
     );
   }
-
+  console.log(userResponse, "response");
   return (
     <div className="space-y-4">
       <h2 className="text-4xl font-bold">{currentQuestion.title}</h2>
@@ -70,6 +70,7 @@ export const Questions = ({ questions }: { questions: Question[] }) => {
               name="quiz-options"
               value={option}
               onChange={handleUserResponse}
+              checked={userResponse[currentIndex]?.answer === option}
             />
             <label className="cursor-pointer" htmlFor={option}>
               {option}
