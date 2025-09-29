@@ -1,0 +1,63 @@
+export const questions = [
+  {
+    id: 1,
+    title: "What is the capital of France?",
+    options: ["Berlin", "Madrid", "Paris", "Rome"],
+    answer: "Paris",
+    points: 10,
+  },
+  {
+    id: 2,
+    title: "Which planet is known as the Red Planet?",
+    options: ["Earth", "Mars", "Jupiter", "Venus"],
+    answer: "Mars",
+    points: 10,
+  },
+  {
+    id: 3,
+    title: "Who developed the theory of relativity?",
+    options: [
+      "Isaac Newton",
+      "Albert Einstein",
+      "Nikola Tesla",
+      "Galileo Galilei",
+    ],
+    answer: "Albert Einstein",
+    points: 10,
+  },
+  {
+    id: 4,
+    title: "What is the largest mammal in the world?",
+    options: ["Elephant", "Blue Whale", "Giraffe", "Shark"],
+    answer: "Blue Whale",
+    points: 10,
+  },
+  {
+    id: 5,
+    title: "Which language is primarily used for web development?",
+    options: ["Python", "JavaScript", "C++", "Ruby"],
+    answer: "JavaScript",
+    points: 10,
+  },
+  {
+    id: 6,
+    title: "What is the boiling point of water at sea level?",
+    options: ["90°C", "100°C", "120°C", "80°C"],
+    answer: "100°C",
+    points: 10,
+  },
+  {
+    id: 7,
+    title: "Which country hosted the 2016 Summer Olympics?",
+    options: ["China", "Brazil", "UK", "Japan"],
+    answer: "Brazil",
+    points: 10,
+  },
+  {
+    id: 8,
+    title: "Which data structure uses FIFO (First In, First Out)?",
+    options: ["Stack", "Queue", "Tree", "Graph"],
+    answer: "Queue",
+    points: 10,
+  },
+];
